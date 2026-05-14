@@ -1,0 +1,2 @@
+GIT se instala en la pc, es una sistema de versionado
+GITHUB es un repositorio remoto con codigo colaborativo
